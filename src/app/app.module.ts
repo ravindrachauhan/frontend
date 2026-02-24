@@ -11,6 +11,9 @@ import { TimetableGridComponent } from './shared/timetable-grid/timetable-grid.c
 import { PeriodCellComponent } from './shared/period-cell/period-cell.component';
 import { NavbarComponent } from './shared/navbar/navbar.component';
 import { SidebarComponent } from './shared/sidebar/sidebar.component';
+import { CommonModule } from '@angular/common';
+import { RouterModule } from '@angular/router';
+
 
 @NgModule({
   declarations: [
@@ -26,7 +29,9 @@ import { SidebarComponent } from './shared/sidebar/sidebar.component';
     BrowserAnimationsModule,
     MatToolbarModule,
     MatButtonModule,
-    MatIconModule
+    MatIconModule,
+    CommonModule,
+    RouterModule.forRoot([])
   ],
   providers: [],
   bootstrap: [AppComponent]
